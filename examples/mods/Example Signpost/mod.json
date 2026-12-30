@@ -1,0 +1,8 @@
+{
+  "id": "example-signpost",
+  "name": "Example Signpost",
+  "version": "1.0",
+  "author": "LudoLens",
+  "description": "U puts a signpost where the mouse points. Shows how a mod is made.",
+  "games": []
+}

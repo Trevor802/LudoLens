@@ -1,0 +1,23 @@
+#include <winver.h>
+#include "common/version.h"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION LUDOLENS_MAJOR, LUDOLENS_MINOR, LUDOLENS_PATCH, 0
+PRODUCTVERSION LUDOLENS_MAJOR, LUDOLENS_MINOR, LUDOLENS_PATCH, 0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "LudoLens"
+      VALUE "FileVersion", LUDOLENS_VERSION
+      VALUE "ProductName", "LudoLens"
+      VALUE "ProductVersion", LUDOLENS_VERSION
+      VALUE "LegalCopyright", "Copyright (c) 2026 Trevor Zhang. MIT License."
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END

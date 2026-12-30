@@ -1,0 +1,7 @@
+bin/
+build/
+dist/
+third_party/
+*.log
+# Personal game saves
+examples/townscaper/backup/

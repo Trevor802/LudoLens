@@ -1,0 +1,5 @@
+#pragma once
+// Generated from src/script/prelude.lua.
+namespace lens::script {
+inline constexpr char kLuaPrelude[] = R"LUDOLENS(@LUDOLENS_LUA_PRELUDE@)LUDOLENS";
+}
